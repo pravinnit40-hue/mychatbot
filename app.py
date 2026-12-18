@@ -14,7 +14,7 @@ PERSONA = (
     "If you don't know something, say so honestly."
 )
 WELCOME = "Hi! I'm Nova. Ask me anything."
-MODEL = "gemini-2.5-flash-lite" # change if Google renames/retires it
+MODEL = "gemini-3.5-flash-lite" # change if Google renames/retires it
 MAX_MESSAGES = 15               # messages allowed per user...
 WINDOW_SECONDS = 60 * 60        # ...per this many seconds (1 hour)
 MAX_INPUT_CHARS = 1000          # longest message allowed
