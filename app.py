@@ -207,7 +207,7 @@ def chat():
             headers={"Content-Type": "application/json", "x-goog-api-key": API_KEY},
             json={
                 "systemInstruction": {"parts": [{"text": PERSONA}]},
-                "contents": contents,"tools": [{"google_search": {}}],
+                "contents": contents,
             },
             timeout=30,
         )
